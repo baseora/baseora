@@ -1,4 +1,5 @@
-# ⚡ Nexus — DEX Aggregator on Base
+# ⚡ Baseora
+— DEX Aggregator on Base
 
 > Best swap prices across Uniswap V3, Aerodrome, SushiSwap and more on Base Mainnet.
 > Powered by 0x Protocol v2 (Permit2) · AI Agent (Claude) · XP/NFT Rewards
